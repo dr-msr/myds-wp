@@ -1244,8 +1244,12 @@ a.skip-link.screen-reader-text:focus {
 }
 
 .myds-navbar .wp-block-navigation__responsive-container.is-menu-open {
+	box-sizing: border-box;
 	padding: 12px var(--myds-edge);
-	background: var(--myds-bg-white);
+}
+
+.myds-navbar .wp-block-navigation:not(.has-background) .wp-block-navigation__responsive-container.is-menu-open {
+	background-color: var(--myds-bg-white);
 	color: var(--myds-txt-black-900);
 }
 
@@ -1253,13 +1257,15 @@ a.skip-link.screen-reader-text:focus {
 	padding-block-start: 56px;
 }
 
-.myds-navbar .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {
+.myds-navbar .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container,
+.myds-navbar .wp-block-navigation__responsive-container.is-menu-open .wp-block-page-list {
 	gap: 4px;
 	width: 100%;
 	align-items: stretch;
 }
 
 .myds-navbar .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content {
+	box-sizing: border-box;
 	width: 100%;
 	padding: 10px;
 	font-size: 1rem;
@@ -1810,12 +1816,19 @@ img {
 }
 
 /* Very long words in titles and navigation wrap instead of widening the page. */
+:where(.wp-block-post-title, .wp-block-query-title) {
+	max-width: 100%;
+}
+
 .wp-block-post-title,
 .wp-block-query-title,
 .myds-post-nav .wp-block-post-navigation-link {
 	min-width: 0;
-	max-width: 100%;
 	overflow-wrap: anywhere;
+}
+
+.myds-post-nav .wp-block-post-navigation-link {
+	max-width: 100%;
 }
 
 .wp-block-comment-content :is(h1, h2, h3, h4, h5, h6) {
