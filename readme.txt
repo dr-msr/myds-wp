@@ -3,7 +3,7 @@ Contributors: drmsr
 Requires at least: 7.1
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -42,6 +42,10 @@ Add the class myds-grid to a Group block, and classes such as myds-col-md-4 and 
 
 == Changelog ==
 
+= 0.1.1 =
+* Replace screenshot.png with a neutral placeholder layout rendered from the Organisation home starter pattern.
+* Fix mobile menu focus ring overflow, dark mode overlay colours, and constrained post titles.
+
 = 0.1.0 =
 * First release.
 
@@ -59,5 +63,5 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 * Inter, Copyright 2016 The Inter Project Authors, SIL Open Font License 1.1, https://github.com/rsms/inter
 * Poppins, Copyright 2020 The Poppins Project Authors, SIL Open Font License 1.1, https://github.com/itfoundry/Poppins
 * Icons and the Malaysian flag in the masthead pattern, drawn for this theme, Copyright 2026 DRMSR Digital & Health Solutions, GPLv2 or later.
-* Screenshot, taken from the theme's demo site, Copyright 2026 DRMSR Digital & Health Solutions, GPLv2 or later.
+* Screenshot, rendered from the theme's Organisation home starter pattern with placeholder content, Copyright 2026 DRMSR Digital & Health Solutions, GPLv2 or later.
 * Colour token values, type scale and component specifications follow MYDS by Unit Nukleus GovTech, https://github.com/govtechmy/myds. See NOTICE.md.
